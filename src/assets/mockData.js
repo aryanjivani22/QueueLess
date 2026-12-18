@@ -1,3 +1,12 @@
+export const ORGANIZATIONS = [
+  'All Service Centers',
+  'Downtown Financial Hub',
+  'MedCare Multispecialty Clinic',
+  'Civic Center Plaza',
+  'Metro Tech Mall',
+  'North Campus Hall',
+];
+
 export const SERVICE_CATEGORIES = [
   'All',
   'Banking',
@@ -11,6 +20,8 @@ export const SERVICE_COUNTERS = [
   {
     id: 'ctr-01',
     code: 'A',
+    counterNumber: 'Counter 01',
+    organization: 'Downtown Financial Hub',
     name: 'Retail Banking & Account Services',
     location: 'Downtown Financial Hub — Counter 01',
     category: 'Banking',
@@ -26,6 +37,8 @@ export const SERVICE_COUNTERS = [
   {
     id: 'ctr-02',
     code: 'B',
+    counterNumber: 'Counter 04',
+    organization: 'MedCare Multispecialty Clinic',
     name: 'Outpatient Diagnostics & Lab',
     location: 'MedCare Clinic Wing B — Desk 04',
     category: 'Healthcare',
@@ -33,7 +46,7 @@ export const SERVICE_COUNTERS = [
     nowServing: 'B-118',
     nextToken: 'B-131',
     waitingCount: 12,
-    avgWaitMinutes: 5,
+    avgWaitMinutes: 4,
     estimatedWait: '48 mins',
     hours: '07:30 AM – 06:00 PM',
     description: 'Blood panel check-in, sample drop-off, and diagnostic report collection.',
@@ -41,12 +54,14 @@ export const SERVICE_COUNTERS = [
   {
     id: 'ctr-03',
     code: 'C',
+    counterNumber: 'Counter 07',
+    organization: 'Civic Center Plaza',
     name: 'Passport & Civil Registry',
     location: 'Civic Center Plaza — Window 07',
     category: 'Government',
     status: 'open',
     nowServing: 'C-019',
-    nextToken: 'C-024',
+    nextToken: 'C-025',
     waitingCount: 4,
     avgWaitMinutes: 7,
     estimatedWait: '28 mins',
@@ -56,6 +71,8 @@ export const SERVICE_COUNTERS = [
   {
     id: 'ctr-04',
     code: 'D',
+    counterNumber: 'Counter 02',
+    organization: 'Metro Tech Mall',
     name: 'Fiber & Mobile Support Lounge',
     location: 'Metro Tech Mall — Pod 02',
     category: 'Telecom',
@@ -71,6 +88,8 @@ export const SERVICE_COUNTERS = [
   {
     id: 'ctr-05',
     code: 'E',
+    counterNumber: 'Counter 05',
+    organization: 'North Campus Hall',
     name: 'Student Admissions & Aid Office',
     location: 'North Campus Hall — Room 105',
     category: 'Campus Desk',
@@ -86,6 +105,8 @@ export const SERVICE_COUNTERS = [
   {
     id: 'ctr-06',
     code: 'F',
+    counterNumber: 'Counter 02',
+    organization: 'MedCare Multispecialty Clinic',
     name: 'Pharmacy Express Pickup',
     location: 'MedCare Clinic Lobby — Counter 02',
     category: 'Healthcare',

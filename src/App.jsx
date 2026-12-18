@@ -53,6 +53,10 @@ export function App() {
             path="/counters"
             element={<CountersPage onBookToken={handleBookToken} />}
           />
+          <Route
+            path="/book-token"
+            element={<CountersPage onBookToken={handleBookToken} />}
+          />
           <Route path="/tracker" element={<LiveTrackerPage tokens={tokens} />} />
           <Route
             path="/my-tokens"

@@ -1,0 +1,222 @@
+.ql-token-confirm-card {
+  overflow: hidden;
+  border-color: var(--color-primary-border);
+  box-shadow: var(--shadow-lg);
+}
+
+.ql-token-confirm-card__banner {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: #ffffff;
+  padding: 1.35rem 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.ql-token-confirm-card__banner-left {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.ql-token-confirm-card__check {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ql-token-confirm-card__banner h2 {
+  color: #ffffff;
+  font-size: var(--text-lg);
+  font-weight: 700;
+  margin-bottom: 0.15rem;
+}
+
+.ql-token-confirm-card__banner p {
+  font-size: var(--text-xs);
+  color: rgba(255, 255, 255, 0.86);
+  margin: 0;
+}
+
+.ql-token-confirm-card__body {
+  padding: 1.75rem;
+  display: grid;
+  grid-template-columns: 1.45fr 0.75fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.ql-token-confirm-card__hero-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px dashed var(--color-border-strong);
+}
+
+.ql-token-confirm-card__micro {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.ql-token-confirm-card__number {
+  font-size: 2.75rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--color-primary);
+}
+
+.ql-token-confirm-card__counter-pill {
+  padding: 0.7rem 1.1rem;
+  border-radius: var(--radius-xl);
+  background-color: var(--color-primary-soft);
+  border: 1px solid var(--color-primary-border);
+  text-align: right;
+}
+
+.ql-token-confirm-card__counter-pill span {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.ql-token-confirm-card__counter-pill strong {
+  font-size: var(--text-base);
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.ql-token-confirm-card__service {
+  margin-bottom: 1.25rem;
+}
+
+.ql-token-confirm-card__service h3 {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.ql-token-confirm-card__service p {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.ql-token-confirm-card__details-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.ql-token-confirm-card__detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.85rem;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  color: var(--color-primary);
+}
+
+.ql-token-confirm-card__detail span {
+  display: block;
+  font-size: 0.68rem;
+  color: var(--color-text-muted);
+}
+
+.ql-token-confirm-card__detail strong {
+  font-size: var(--text-xs);
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+.ql-token-confirm-card__qr-panel {
+  padding: 1.35rem;
+  border-radius: var(--radius-xl);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ql-token-confirm-card__qr-box {
+  padding: 0.65rem;
+  background-color: var(--color-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xs);
+  margin-bottom: 0.85rem;
+}
+
+.ql-token-confirm-card__qr-title {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 0.2rem;
+}
+
+.ql-token-confirm-card__qr-sub {
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.ql-token-confirm-card__actions {
+  padding: 1.15rem 1.75rem;
+  border-top: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.ql-token-confirm-card__left-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .ql-token-confirm-card__body {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .ql-token-confirm-card__details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ql-token-confirm-card__body,
+  .ql-token-confirm-card__banner,
+  .ql-token-confirm-card__actions {
+    padding-left: 1.15rem;
+    padding-right: 1.15rem;
+  }
+}
