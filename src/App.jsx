@@ -5,9 +5,12 @@ import { DashboardLayout } from './layouts/DashboardLayout';
 import { LandingPage } from './pages/LandingPage';
 import { LoginPage } from './pages/LoginPage';
 import { VerifyOtpPage } from './pages/VerifyOtpPage';
+import { UserDashboardPage } from './pages/UserDashboardPage';
 import { CountersPage } from './pages/CountersPage';
 import { LiveTrackerPage } from './pages/LiveTrackerPage';
 import { MyTokensPage } from './pages/MyTokensPage';
+import { NotificationsPage } from './pages/NotificationsPage';
+import { ProfilePage } from './pages/ProfilePage';
 import { CounterDeskPage } from './pages/CounterDeskPage';
 import { INITIAL_MY_TOKENS } from './assets/mockData';
 
@@ -38,8 +41,14 @@ export function App() {
         <Route path="/login" element={<LoginPage />} />
         <Route path="/verify-otp" element={<VerifyOtpPage />} />
 
-        {/* Application Workspace */}
+        {/* Authenticated User Dashboard & Workspace */}
         <Route element={<DashboardLayout />}>
+          <Route
+            path="/dashboard"
+            element={
+              <UserDashboardPage tokens={tokens} onBookToken={handleBookToken} />
+            }
+          />
           <Route
             path="/counters"
             element={<CountersPage onBookToken={handleBookToken} />}
@@ -51,6 +60,8 @@ export function App() {
               <MyTokensPage tokens={tokens} onCancelToken={handleCancelToken} />
             }
           />
+          <Route path="/notifications" element={<NotificationsPage />} />
+          <Route path="/profile" element={<ProfilePage />} />
           <Route path="/desk" element={<CounterDeskPage />} />
         </Route>
 

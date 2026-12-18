@@ -109,26 +109,35 @@ export function Navbar({ variant = 'public', onToggleSidebar }) {
             </>
           ) : (
             <>
-              <div className="ql-navbar__status-pill" title="UI Preview Mode">
-                <span className="ql-navbar__live-dot" />
-                <span>Live Preview</span>
-              </div>
               <Link
-                to="/tracker"
+                to="/notifications"
                 className="ql-navbar__icon-btn"
-                aria-label="Active queue notifications"
-                title="View Live Queue Tracker"
+                aria-label="Notifications"
+                title="Notifications"
               >
                 <Bell size={18} />
                 <span className="ql-navbar__badge-dot" />
               </Link>
+
               {location.pathname !== '/counters' && (
-                <Link to="/counters">
+                <Link to="/counters" className="ql-navbar__new-token-btn">
                   <Button size="sm" leftIcon={<Ticket size={15} />}>
-                    New Token
+                    Book New Token
                   </Button>
                 </Link>
               )}
+
+              <Link
+                to="/profile"
+                className="ql-navbar__profile"
+                title="View Profile"
+              >
+                <span className="ql-navbar__avatar" aria-hidden="true">AM</span>
+                <span className="ql-navbar__profile-info">
+                  <strong>Aarav Mehta</strong>
+                  <small>+91 98765 43210</small>
+                </span>
+              </Link>
             </>
           )}
         </div>

@@ -88,7 +88,7 @@ export function VerifyOtpPage() {
     setVerifying(true);
     setTimeout(() => {
       setVerifying(false);
-      navigate('/counters');
+      navigate('/dashboard');
     }, 350);
   };
 

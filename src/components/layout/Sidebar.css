@@ -85,6 +85,38 @@
     transform var(--transition-fast);
 }
 
+.ql-sidebar__link-text {
+  flex: 1;
+}
+
+.ql-sidebar__badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.12rem 0.48rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary);
+  color: var(--color-text-inverse);
+}
+
+.ql-sidebar__bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.ql-sidebar__logout {
+  border-top: 1px solid var(--color-border);
+  padding-top: 0.85rem;
+  border-radius: var(--radius-md);
+  color: var(--color-danger);
+}
+
+.ql-sidebar__logout:hover {
+  background-color: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
 .ql-sidebar__link:hover {
   background-color: var(--color-bg);
   color: var(--color-text);
