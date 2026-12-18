@@ -1,0 +1,138 @@
+import React, { useState } from 'react';
+import { Link, NavLink, useLocation } from 'react-router-dom';
+import { Menu, X, Ticket, Bell, ArrowRight } from 'lucide-react';
+import { Button } from '../ui';
+import logoMark from '../../assets/logo.svg';
+import './Navbar.css';
+
+/**
+ * Reusable top Navbar supporting both public marketing links and dashboard mode controls.
+ */
+export function Navbar({ variant = 'public', onToggleSidebar }) {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const location = useLocation();
+
+  const publicLinks = [
+    { to: '/', label: 'Overview' },
+    { to: '/counters', label: 'Service Counters' },
+    { to: '/tracker', label: 'Live Queue' },
+    { to: '/my-tokens', label: 'My Tokens' },
+  ];
+
+  const isPublic = variant === 'public';
+
+  return (
+    <header className={`ql-navbar ${isPublic ? 'ql-navbar--public' : 'ql-navbar--app'}`}>
+      <div className={`ql-navbar__inner ${isPublic ? 'ql-container' : ''}`}>
+        <div className="ql-navbar__left">
+          {!isPublic && (
+            <button
+              type="button"
+              className="ql-navbar__sidebar-btn"
+              onClick={onToggleSidebar}
+              aria-label="Open navigation menu"
+            >
+              <Menu size={20} />
+            </button>
+          )}
+
+          <Link to="/" className="ql-navbar__brand">
+            <img src={logoMark} alt="QueueLess logo" className="ql-navbar__logo" />
+            <span className="ql-navbar__brand-text">
+              Queue<span>Less</span>
+            </span>
+          </Link>
+        </div>
+
+        {isPublic && (
+          <nav className="ql-navbar__links" aria-label="Primary navigation">
+            {publicLinks.map((item) => (
+              <NavLink
+                key={item.to}
+                to={item.to}
+                end={item.to === '/'}
+                className={({ isActive }) =>
+                  `ql-navbar__link ${isActive ? 'ql-navbar__link--active' : ''}`
+                }
+              >
+                {item.label}
+              </NavLink>
+            ))}
+          </nav>
+        )}
+
+        <div className="ql-navbar__actions">
+          {isPublic ? (
+            <>
+              <Link to="/desk" className="ql-navbar__desk-link">
+                Counter Desk UI
+              </Link>
+              <Link to="/counters">
+                <Button size="sm" rightIcon={<ArrowRight size={15} />}>
+                  Book Token
+                </Button>
+              </Link>
+              <button
+                type="button"
+                className="ql-navbar__mobile-toggle"
+                onClick={() => setMobileMenuOpen((prev) => !prev)}
+                aria-label="Toggle navigation menu"
+                aria-expanded={mobileMenuOpen}
+              >
+                {mobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
+              </button>
+            </>
+          ) : (
+            <>
+              <div className="ql-navbar__status-pill" title="UI Preview Mode">
+                <span className="ql-navbar__live-dot" />
+                <span>Live Preview</span>
+              </div>
+              <Link
+                to="/tracker"
+                className="ql-navbar__icon-btn"
+                aria-label="Active queue notifications"
+                title="View Live Queue Tracker"
+              >
+                <Bell size={18} />
+                <span className="ql-navbar__badge-dot" />
+              </Link>
+              {location.pathname !== '/counters' && (
+                <Link to="/counters">
+                  <Button size="sm" leftIcon={<Ticket size={15} />}>
+                    New Token
+                  </Button>
+                </Link>
+              )}
+            </>
+          )}
+        </div>
+      </div>
+
+      {isPublic && mobileMenuOpen && (
+        <nav className="ql-navbar__mobile-drawer ql-fade-in" aria-label="Mobile navigation">
+          {publicLinks.map((item) => (
+            <NavLink
+              key={item.to}
+              to={item.to}
+              end={item.to === '/'}
+              onClick={() => setMobileMenuOpen(false)}
+              className={({ isActive }) =>
+                `ql-navbar__mobile-link ${isActive ? 'ql-navbar__mobile-link--active' : ''}`
+              }
+            >
+              {item.label}
+            </NavLink>
+          ))}
+          <NavLink
+            to="/desk"
+            onClick={() => setMobileMenuOpen(false)}
+            className="ql-navbar__mobile-link"
+          >
+            Counter Desk UI
+          </NavLink>
+        </nav>
+      )}
+    </header>
+  );
+}

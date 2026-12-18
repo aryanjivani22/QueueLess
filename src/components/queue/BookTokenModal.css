@@ -1,0 +1,106 @@
+.ql-book-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ql-book-form__preview {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  background-color: var(--color-primary-soft);
+  border: 1px solid var(--color-primary-border);
+  border-radius: var(--radius-lg);
+}
+
+.ql-book-form__preview span {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--color-text-secondary);
+}
+
+.ql-book-form__preview strong {
+  font-size: var(--text-sm);
+  color: var(--color-primary);
+}
+
+.ql-book-form__row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.875rem;
+}
+
+.ql-token-confirm {
+  text-align: center;
+  padding: 0.5rem 0;
+}
+
+.ql-token-confirm__badge {
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 0.85rem;
+  border-radius: 50%;
+  background-color: var(--color-success-bg);
+  color: var(--color-success);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ql-token-confirm__label {
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.ql-token-confirm__number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--color-primary);
+  margin-bottom: 0.75rem;
+}
+
+.ql-token-confirm__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+  margin-bottom: 1.25rem;
+}
+
+.ql-token-confirm__summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  text-align: left;
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+}
+
+.ql-token-confirm__summary span {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+}
+
+.ql-token-confirm__summary strong {
+  font-size: var(--text-xs);
+  color: var(--color-text);
+}
+
+@media (max-width: 540px) {
+  .ql-book-form__row,
+  .ql-book-form__preview,
+  .ql-token-confirm__summary {
+    grid-template-columns: 1fr;
+  }
+}

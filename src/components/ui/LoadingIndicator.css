@@ -1,0 +1,109 @@
+.ql-loader {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.ql-loader--full {
+  width: 100%;
+  min-height: 220px;
+  flex-direction: column;
+}
+
+.ql-loader__label {
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+/* Spinner */
+.ql-loader-spinner {
+  border-radius: 50%;
+  border: 2.5px solid var(--color-primary-border);
+  border-top-color: var(--color-primary);
+  animation: ql-spin 0.7s linear infinite;
+}
+
+.ql-loader-spinner--sm {
+  width: 18px;
+  height: 18px;
+}
+
+.ql-loader-spinner--md {
+  width: 26px;
+  height: 26px;
+}
+
+.ql-loader-spinner--lg {
+  width: 38px;
+  height: 38px;
+  border-width: 3px;
+}
+
+/* Dots */
+.ql-loader-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.ql-loader-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  animation: ql-pulse 1.2s ease-in-out infinite;
+}
+
+.ql-loader-dots--sm span {
+  width: 6px;
+  height: 6px;
+}
+
+.ql-loader-dots--lg span {
+  width: 10px;
+  height: 10px;
+}
+
+.ql-loader-dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.ql-loader-dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+/* Skeleton */
+.ql-skeleton-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.ql-skeleton {
+  border-radius: var(--radius-md);
+  background: linear-gradient(
+    90deg,
+    var(--color-bg-subtle) 25%,
+    #e2e8f0 50%,
+    var(--color-bg-subtle) 75%
+  );
+  background-size: 200% 100%;
+  animation: ql-shimmer 1.4s infinite linear;
+}
+
+.ql-skeleton--title {
+  height: 20px;
+  width: 48%;
+}
+
+.ql-skeleton--line {
+  height: 14px;
+  width: 100%;
+}
+
+.ql-skeleton--short {
+  width: 70%;
+}

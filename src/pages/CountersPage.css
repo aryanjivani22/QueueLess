@@ -1,0 +1,64 @@
+.ql-counters-toolbar {
+  margin-bottom: 1.5rem;
+}
+
+.ql-counters-toolbar__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.ql-counters-toolbar__search {
+  flex: 1 1 280px;
+  max-width: 380px;
+}
+
+.ql-category-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.ql-category-pill {
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-secondary);
+  color: var(--color-text-secondary);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.ql-category-pill:hover {
+  border-color: var(--color-primary-border);
+  color: var(--color-primary);
+}
+
+.ql-category-pill--active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-text-inverse);
+}
+
+.ql-empty-state {
+  text-align: center;
+  padding: 2.5rem 1rem;
+}
+
+.ql-empty-state h3 {
+  font-size: var(--text-lg);
+  margin-bottom: 0.4rem;
+}
+
+.ql-empty-state p {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: 1rem;
+}

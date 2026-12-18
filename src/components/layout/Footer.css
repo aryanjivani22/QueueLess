@@ -1,0 +1,112 @@
+.ql-footer {
+  background-color: var(--color-secondary);
+  border-top: 1px solid var(--color-border);
+  padding: 3rem 0 1.5rem;
+  margin-top: auto;
+}
+
+.ql-footer--compact {
+  padding: 1rem 1.5rem;
+  background-color: transparent;
+}
+
+.ql-footer__compact-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.ql-footer__copy {
+  margin: 0;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.ql-footer__compact-links {
+  display: flex;
+  gap: 1.25rem;
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+
+.ql-footer__compact-links a:hover {
+  color: var(--color-primary);
+}
+
+.ql-footer__grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  gap: 2.5rem;
+  padding-bottom: 2rem;
+}
+
+.ql-footer__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 700;
+  font-size: var(--text-lg);
+  margin-bottom: 0.75rem;
+}
+
+.ql-footer__brand span span {
+  color: var(--color-primary);
+}
+
+.ql-footer__tagline {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  max-width: 340px;
+  margin: 0;
+}
+
+.ql-footer__heading {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  margin-bottom: 0.85rem;
+  color: var(--color-text);
+}
+
+.ql-footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.ql-footer__list a {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  transition: color var(--transition-fast);
+}
+
+.ql-footer__list a:hover {
+  color: var(--color-primary);
+}
+
+.ql-footer__bottom {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.ql-footer__bottom p {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .ql-footer__grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+}
