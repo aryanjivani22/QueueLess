@@ -1,217 +1,79 @@
-.ql-tracker-controls {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.65rem;
-}
-
-.ql-tracker-grid {
-  display: grid;
-  grid-template-columns: 1.45fr 1fr;
-  gap: 1.5rem;
-  align-items: start;
-}
-
-.ql-tracker-pass__head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1.5rem;
-}
-
-.ql-tracker-pass__category {
-  display: inline-block;
-  font-size: var(--text-xs);
-  font-weight: 600;
-  color: var(--color-primary);
-  background-color: var(--color-primary-soft);
-  padding: 0.25rem 0.65rem;
-  border-radius: var(--radius-full);
-  margin-bottom: 0.5rem;
-}
-
-.ql-tracker-pass__counter {
-  font-size: var(--text-xl);
-  font-weight: 700;
-  margin-bottom: 0.3rem;
-}
-
-.ql-tracker-pass__location {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  font-size: var(--text-xs);
-  color: var(--color-text-muted);
-  margin: 0;
-}
-
-.ql-tracker-pass__hero {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.25rem;
-  padding: 1.5rem;
-  border-radius: var(--radius-xl);
-  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
-  color: #ffffff;
-  margin-bottom: 1.5rem;
-}
-
-.ql-tracker-pass__token span,
-.ql-tracker-pass__serving span {
-  display: block;
-  font-size: var(--text-xs);
-  opacity: 0.85;
-  margin-bottom: 0.25rem;
-}
-
-.ql-tracker-pass__token strong {
-  font-size: 2.5rem;
-  font-weight: 800;
-  line-height: 1;
-}
-
-.ql-tracker-pass__serving {
-  text-align: right;
-}
-
-.ql-tracker-pass__serving strong {
-  font-size: 1.65rem;
-  font-weight: 700;
-}
-
-.ql-tracker-pass__divider {
-  width: 1px;
-  height: 52px;
-  background-color: rgba(255, 255, 255, 0.25);
-}
-
-.ql-tracker-progress {
-  margin-bottom: 1.5rem;
-}
-
-.ql-tracker-progress__head {
-  display: flex;
-  justify-content: space-between;
-  font-size: var(--text-sm);
-  color: var(--color-text-secondary);
-  margin-bottom: 0.5rem;
-}
-
-.ql-tracker-progress__head strong {
-  color: var(--color-text);
-}
-
-.ql-tracker-progress__track {
-  height: 10px;
-  border-radius: var(--radius-full);
-  background-color: var(--color-bg-subtle);
-  overflow: hidden;
-}
-
-.ql-tracker-progress__fill {
-  height: 100%;
-  border-radius: var(--radius-full);
-  background-color: var(--color-primary);
-  transition: width 320ms cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.ql-tracker-pass__stats {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.85rem;
-}
-
-.ql-tracker-stat {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.6rem;
-  padding: 0.85rem;
-  border-radius: var(--radius-lg);
-  background-color: var(--color-bg);
-  border: 1px solid var(--color-border);
-  color: var(--color-primary);
-}
-
-.ql-tracker-stat span {
-  display: block;
-  font-size: 0.7rem;
-  color: var(--color-text-muted);
-}
-
-.ql-tracker-stat strong {
-  font-size: var(--text-xs);
-  color: var(--color-text);
-}
-
-.ql-tracker-side {
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-}
-
-.ql-timeline {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-
-.ql-timeline__item {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.75rem;
-  color: var(--color-text-muted);
-}
-
-.ql-timeline__item strong {
-  display: block;
-  font-size: var(--text-sm);
-  color: var(--color-text);
-}
-
-.ql-timeline__item span {
-  font-size: var(--text-xs);
-  color: var(--color-text-secondary);
-}
-
-.ql-timeline__item--done {
-  color: var(--color-success);
-}
-
-.ql-timeline__item--active {
-  color: var(--color-primary);
-}
-
-.ql-sync-box {
-  padding: 0.5rem 0;
-}
-
-@media (max-width: 980px) {
-  .ql-tracker-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 580px) {
-  .ql-tracker-pass__stats {
-    grid-template-columns: 1fr;
-  }
-
-  .ql-tracker-pass__hero {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .ql-tracker-pass__divider {
-    width: 100%;
-    height: 1px;
-  }
-
-  .ql-tracker-pass__serving {
-    text-align: left;
-  }
-}
+.ql-tracker-page{display:grid;gap:18px}
+.ql-tracker-topline{display:flex;align-items:center;justify-content:space-between}
+.ql-tracker-topline>a{display:flex;align-items:center;gap:6px;color:#64748b;font-size:11px;font-weight:600}
+.ql-tracker-topline>a:hover{color:#2563eb}
+.ql-demo-indicator{display:flex;align-items:center;gap:6px;color:#64748b;font-size:10px}
+.ql-demo-indicator i{width:7px;height:7px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 3px #dcfce7}
+.ql-tracker-page .ql-page-header{margin-bottom:0}
+.ql-tracker-controls{display:flex;flex-wrap:wrap;gap:8px}
+.ql-live-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.ql-live-stat .ql-card__body{display:grid;gap:5px}
+.ql-live-stat .ops-metric-icon{margin-bottom:5px}
+.ql-live-stat .ops-metric-icon--amber{color:#d97706;background:#fffbeb}
+.ql-live-stat .ops-metric-icon--green{color:#16a34a;background:#f0fdf4}
+.ql-live-stat strong{font-size:21px;line-height:1.15}
+.ql-live-stat .ql-card__body>span:last-child{font-size:11px;color:#64748b}
+.ql-tracker-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(270px,.75fr);gap:16px;align-items:start}
+.ql-tracker-main,.ql-tracker-aside{display:grid;gap:16px;min-width:0}
+.ql-token-information__head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.ql-token-label{font-size:9px;font-weight:800;letter-spacing:.11em;color:#2563eb}
+.ql-token-information__head h2{font-size:17px;margin:6px 0}
+.ql-token-information__head p{display:flex;align-items:center;gap:5px;color:#64748b;font-size:10px;margin:0}
+.ql-token-highlight{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px;margin:20px 0 18px;background:#eff6ff;border-radius:12px}
+.ql-token-highlight>div{display:grid;gap:5px}
+.ql-token-highlight span{font-size:10px;color:#475569}
+.ql-token-highlight strong{font-size:35px;line-height:1.1;letter-spacing:-.04em;color:#2563eb}
+.ql-token-highlight b{font-size:20px;color:#0f172a}
+.ql-token-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ql-token-meta>div{display:flex;align-items:flex-start;gap:8px;color:#2563eb}
+.ql-token-meta>div>span{display:grid;gap:3px;min-width:0}
+.ql-token-meta small{color:#94a3b8;font-size:9px}
+.ql-token-meta strong{color:#334155;font-size:10px;overflow-wrap:anywhere}
+.ql-progress-block{margin-top:20px}
+.ql-progress-heading,.ql-progress-foot{display:flex;justify-content:space-between;gap:12px}
+.ql-progress-heading{font-size:10px;color:#64748b;margin-bottom:9px}
+.ql-progress-heading strong{color:#0f172a;text-align:right}
+.ql-progress-track{height:8px;background:#e2e8f0;border-radius:99px;overflow:hidden}
+.ql-progress-track span{height:100%;display:block;border-radius:99px;background:#2563eb;transition:width .5s ease}
+.ql-progress-foot{margin-top:6px;font-size:9px;color:#94a3b8}
+.ql-journey-card .ql-card__body{padding-top:2px}
+.ql-journey{list-style:none;padding:0;margin:0;display:grid}
+.ql-journey li{position:relative;display:grid;grid-template-columns:27px 1fr auto;align-items:start;gap:11px;padding:10px 0;min-height:56px}
+.ql-journey li:not(:last-child)::after{content:"";position:absolute;top:34px;bottom:-4px;left:12px;width:1px;background:#e2e8f0}
+.ql-journey-marker{z-index:1;width:25px;height:25px;border:1px solid #cbd5e1;border-radius:50%;display:grid;place-items:center;background:white;color:#94a3b8;font-size:10px;font-weight:700}
+.ql-journey li.is-done .ql-journey-marker{color:#16a34a;border-color:#bbf7d0;background:#f0fdf4}
+.ql-journey li.is-current .ql-journey-marker{color:#2563eb;border-color:#93c5fd;background:#eff6ff;animation:ql-journey-pulse 1.8s infinite}
+.ql-journey li>div{display:grid;gap:3px;padding-top:2px}
+.ql-journey li strong{font-size:11px}
+.ql-journey li small{font-size:9px;color:#94a3b8}
+.ql-journey-live{font-size:8px;letter-spacing:.06em;font-weight:800;color:#2563eb;background:#eff6ff;border-radius:99px;padding:5px 7px}
+.ql-checkin-card{text-align:center}
+.ql-checkin-card .ql-card__header{text-align:left}
+.ql-qr-wrap{display:grid;place-items:center;margin:5px auto 10px;padding:8px;border:1px solid #e2e8f0;width:max-content;border-radius:13px}
+.ql-qr-token{display:block;color:#2563eb;font-size:15px;margin-top:3px}
+.ql-checkin-card .ql-card__body>p{font-size:10px;color:#64748b;margin:4px 0 13px}
+.ql-checkin-location{display:flex;align-items:flex-start;gap:6px;text-align:left;padding-top:11px;border-top:1px solid #f1f5f9;color:#2563eb}
+.ql-checkin-location span{color:#475569;font-size:10px}
+.ql-notification-toggle{width:100%;display:flex;align-items:center;gap:10px;text-align:left;background:#fff;border:1px solid #e2e8f0;border-radius:9px;padding:11px;cursor:pointer}
+.ql-notification-icon{width:32px;height:32px;display:grid;place-items:center;background:#f1f5f9;color:#64748b;border-radius:8px}
+.ql-notification-toggle.is-enabled .ql-notification-icon{background:#eff6ff;color:#2563eb}
+.ql-notification-toggle>span:nth-child(2){min-width:0;flex:1}
+.ql-notification-toggle strong,.ql-notification-toggle small{display:block}
+.ql-notification-toggle strong{font-size:10px;color:#0f172a}
+.ql-notification-toggle small{font-size:9px;color:#64748b;margin-top:3px}
+.ql-notification-toggle>i{width:28px;height:16px;background:#cbd5e1;border-radius:99px;position:relative}
+.ql-notification-toggle>i::after{content:"";position:absolute;width:12px;height:12px;left:2px;top:2px;border-radius:50%;background:white;transition:transform .18s}
+.ql-notification-toggle.is-enabled>i{background:#2563eb}
+.ql-notification-toggle.is-enabled>i::after{transform:translateX(12px)}
+.ql-notification-channel{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+.ql-notification-channel>span{display:flex;align-items:center;gap:6px;color:#64748b;font-size:9px}
+.ql-cancel-card .ql-card__body{display:grid;gap:13px}
+.ql-cancel-card .ql-card__body>div{display:flex;align-items:flex-start;gap:9px;color:#dc2626}
+.ql-cancel-card .ql-card__body>div>span{display:grid;gap:2px}
+.ql-cancel-card strong{font-size:11px;color:#0f172a}
+.ql-cancel-card small{font-size:9px;color:#64748b}
+.ql-cancel-card .ql-btn{height:34px;font-size:10px}
+.ql-tracker-page .ql-modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}
+@keyframes ql-journey-pulse{0%,100%{box-shadow:0 0 0 0 #2563eb22}50%{box-shadow:0 0 0 5px #2563eb12}}
+@media(max-width:980px){.ql-tracker-grid{grid-template-columns:1fr}.ql-tracker-aside{grid-template-columns:repeat(2,minmax(0,1fr))}.ql-cancel-card{grid-column:1/-1}}
+@media(max-width:680px){.ql-live-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.ql-tracker-aside{grid-template-columns:1fr}.ql-cancel-card{grid-column:auto}.ql-tracker-controls{width:100%}.ql-tracker-controls .ql-btn{flex:1}.ql-token-meta{grid-template-columns:1fr}.ql-token-highlight{padding:15px}.ql-token-highlight strong{font-size:29px}.ql-token-highlight b{font-size:17px}.ql-tracker-topline{align-items:flex-start}}
