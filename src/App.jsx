@@ -3,6 +3,8 @@ import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { MainLayout } from './layouts/MainLayout';
 import { DashboardLayout } from './layouts/DashboardLayout';
 import { LandingPage } from './pages/LandingPage';
+import { LoginPage } from './pages/LoginPage';
+import { VerifyOtpPage } from './pages/VerifyOtpPage';
 import { CountersPage } from './pages/CountersPage';
 import { LiveTrackerPage } from './pages/LiveTrackerPage';
 import { MyTokensPage } from './pages/MyTokensPage';
@@ -31,6 +33,10 @@ export function App() {
         <Route element={<MainLayout />}>
           <Route path="/" element={<LandingPage onBookToken={handleBookToken} />} />
         </Route>
+
+        {/* Authentication Screens */}
+        <Route path="/login" element={<LoginPage />} />
+        <Route path="/verify-otp" element={<VerifyOtpPage />} />
 
         {/* Application Workspace */}
         <Route element={<DashboardLayout />}>

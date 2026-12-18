@@ -1,0 +1,291 @@
+/* ==========================================================================
+   QueueLess Authentication Screens Styles
+   ========================================================================== */
+
+.ql-auth-card {
+  width: 100%;
+}
+
+.ql-auth-card__logo-badge {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-xl);
+  background-color: var(--color-primary-soft);
+  border: 1px solid var(--color-primary-border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.35rem;
+}
+
+.ql-auth-card__title {
+  font-size: clamp(1.6rem, 2.6vw, 2rem);
+  font-weight: 800;
+  margin-bottom: 0.45rem;
+}
+
+.ql-auth-card__subtitle {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: 1.85rem;
+}
+
+.ql-auth-card__subtitle strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.ql-auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Mobile Number Input with +91 Prefix */
+.ql-phone-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.ql-phone-field__label {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.ql-phone-field__control {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 50px;
+  background-color: var(--color-secondary);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.ql-phone-field__control:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3.5px rgba(37, 99, 235, 0.14);
+}
+
+.ql-phone-field--error .ql-phone-field__control {
+  border-color: var(--color-danger);
+}
+
+.ql-phone-field--error .ql-phone-field__control:focus-within {
+  box-shadow: 0 0 0 3.5px rgba(220, 38, 38, 0.14);
+}
+
+.ql-phone-field__prefix {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 100%;
+  padding: 0 0.9rem;
+  background-color: var(--color-bg);
+  border-right: 1px solid var(--color-border);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-text);
+  flex-shrink: 0;
+}
+
+.ql-phone-field__flag {
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 0.15rem 0.35rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.ql-phone-field__input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: none;
+  background: transparent;
+  padding: 0 2.5rem 0 0.9rem;
+  font-size: var(--text-base);
+  font-weight: 500;
+  color: var(--color-text);
+  letter-spacing: 0.03em;
+}
+
+.ql-phone-field__input:focus {
+  outline: none;
+}
+
+.ql-phone-field__input::placeholder {
+  color: var(--color-text-muted);
+  letter-spacing: normal;
+}
+
+.ql-phone-field__icon {
+  position: absolute;
+  right: 0.9rem;
+  color: var(--color-text-muted);
+  display: inline-flex;
+  pointer-events: none;
+}
+
+.ql-phone-field__hint {
+  margin: 0;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.ql-phone-field__hint--error {
+  color: var(--color-danger);
+  font-weight: 500;
+}
+
+.ql-auth-submit {
+  height: 48px;
+  border-radius: var(--radius-xl);
+}
+
+.ql-auth-card__footer {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.ql-auth-card__security {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.ql-auth-card__alt-link {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.ql-auth-card__alt-link:hover {
+  text-decoration: underline;
+}
+
+/* Back to Login Link */
+.ql-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 1.35rem;
+}
+
+.ql-back-link:hover {
+  text-decoration: underline;
+}
+
+/* Six-Digit OTP Input Boxes */
+.ql-otp-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.ql-otp-boxes {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.ql-otp-box {
+  width: 100%;
+  height: 54px;
+  text-align: center;
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-text);
+  background-color: var(--color-secondary);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.ql-otp-box:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3.5px rgba(37, 99, 235, 0.14);
+  transform: translateY(-1px);
+}
+
+.ql-otp-box--filled {
+  border-color: var(--color-primary-border);
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.ql-otp-box--error {
+  border-color: var(--color-danger);
+}
+
+.ql-otp-resent-notice {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-success);
+}
+
+.ql-otp-resend-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+
+.ql-otp-resend-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-primary);
+  cursor: pointer;
+}
+
+.ql-otp-resend-btn:disabled {
+  color: var(--color-text-muted);
+  cursor: not-allowed;
+}
+
+@media (max-width: 440px) {
+  .ql-otp-boxes {
+    gap: 0.4rem;
+  }
+
+  .ql-otp-box {
+    height: 46px;
+    font-size: var(--text-lg);
+    border-radius: var(--radius-lg);
+  }
+}

@@ -1,0 +1,65 @@
+.ql-auth-illus {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.25rem;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.ql-auth-illus__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-secondary);
+  border: 1px solid var(--color-primary-border);
+  color: var(--color-primary);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  box-shadow: var(--shadow-xs);
+}
+
+.ql-auth-illus__svg {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+}
+
+.ql-auth-illus__caption h3 {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  margin-bottom: 0.45rem;
+}
+
+.ql-auth-illus__caption p {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: 1rem;
+}
+
+.ql-auth-illus__pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+.ql-auth-illus__pills span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-secondary);
+  border: 1px solid var(--color-border);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.ql-auth-illus__pills svg {
+  color: var(--color-primary);
+}
