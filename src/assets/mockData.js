@@ -186,3 +186,51 @@ export const PLATFORM_METRICS = [
   { label: 'Tokens Issued Today', value: '1,482', delta: '98.4% on-time' },
   { label: 'Live Wait Accuracy', value: '96.2%', delta: 'Real-time sync' },
 ];
+
+export const HOMEPAGE_STATS = [
+  {
+    id: 'visitors',
+    label: 'Total Visitors',
+    value: '128,450+',
+    detail: 'Visitors served without crowded lobbies',
+  },
+  {
+    id: 'counters',
+    label: 'Active Counters',
+    value: '340+',
+    detail: 'Connected service desks across branches',
+  },
+  {
+    id: 'tokens',
+    label: 'Tokens Served',
+    value: '1.2M+',
+    detail: 'Digital tokens completed on schedule',
+  },
+];
+
+export const TESTIMONIALS = [
+  {
+    id: 'rev-1',
+    name: 'Dr. Maya Krishnan',
+    role: 'Operations Director, MedCare Diagnostics',
+    initials: 'MK',
+    quote:
+      'QueueLess cut our lobby congestion by over 60%. Patients book their lab token from home and walk in right when their name appears.',
+  },
+  {
+    id: 'rev-2',
+    name: 'Jordan Alvarez',
+    role: 'Retail Banking Customer',
+    initials: 'JA',
+    quote:
+      'Instead of losing an entire lunch break in a branch line, I grabbed token A-047 on my phone, tracked three turns remotely, and finished in five minutes.',
+  },
+  {
+    id: 'rev-3',
+    name: 'Priya Deshmukh',
+    role: 'Student Services Lead, North Campus',
+    initials: 'PD',
+    quote:
+      'During admission week, QR check-in and live queue alerts kept hundreds of students informed without chaos at the reception desk.',
+  },
+];
